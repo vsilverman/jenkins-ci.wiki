@@ -11,3 +11,7 @@ Verify that you can successfully sign-in.
 LOOK AT ACTIVITY inside Jenkins-BlueOcean
 
 ![Jenkins-BlueOcean-activity](https://user-images.githubusercontent.com/2159948/58137919-0c91f800-7be9-11e9-861e-6f7683fa01c4.png)
+
+Now start several new builds and after that rerun any previously executed job.
+
+![](https://github.com/art-101/images/blob/master/JenkinsBlueOceanBuildJavaApp.png)
