@@ -1,7 +1,5 @@
 Welcome to the jenkins-ci wiki!
 
-https://user-images.githubusercontent.com/2159948/58136193-1d8b3b00-7be2-11e9-8370-827acc434747.png
-
 ![Jenkins Demo Login](https://user-images.githubusercontent.com/2159948/58136193-1d8b3b00-7be2-11e9-8370-827acc434747.png)
 
 Verify that you can successfully sign-in.
@@ -26,6 +24,9 @@ completed successfully. You may also verify that your app is ready for demo or d
 
 ![](https://github.com/art-101/images/blob/master/JenkinsBlueOceanPipelineDemo-57.png)
 
-![](https://github.com/art-101/images/blob/master/JenkinsBlueOceanPipelineDemo-57.png)
+Switch to the "Tests" tab and verify that all tests had passed.  
+You may observe also the time of execution for every test.
+
+![](https://github.com/art-101/images/blob/master/JenkinsBlueOceanTests-57.png)
 
 
