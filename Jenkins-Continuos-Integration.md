@@ -1,5 +1,14 @@
 Welcome to the jenkins-ci wiki!
 
+Purpose of this overview is to show how to automate the process of building, testing and deploying 
+your java and python apps using Jenkins Pipeline.
+
+To start the process follow [these instructions](https://github.com/vsilverman/jenkins-ci)
+
+After starting Jenkins and properly configuring your account according to above instructions 
+you may point your browser to https://localhost:8080 and login to your Jenkins account as 
+admin user with demo/demo (login_name/password) credentials.
+
 ![Jenkins Demo Login](https://user-images.githubusercontent.com/2159948/58136193-1d8b3b00-7be2-11e9-8370-827acc434747.png)
 
 Verify that you can successfully sign-in.
