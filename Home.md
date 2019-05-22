@@ -20,4 +20,12 @@ Watch execution of your pipeline and observe how after build steps the test step
 
 ![](https://github.com/art-101/images/blob/master/JenkinsBlueOceanPipeline-57.png)
 
-![](https://github.com/art-101/images/blob/master/JenkinsBlueOceanPipeline-57.png)
+Wait until entire pipeline will be completed.  
+In case the color of the header will change to "green"  you will know that the pipeline
+completed successfully. You may also verify that your app is ready for demo or deployment.
+
+![](https://github.com/art-101/images/blob/master/JenkinsBlueOceanPipelineDemo-57.png)
+
+![](https://github.com/art-101/images/blob/master/JenkinsBlueOceanPipelineDemo-57.png)
+
+
