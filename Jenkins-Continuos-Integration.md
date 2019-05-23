@@ -13,7 +13,7 @@ admin user with demo/demo (login_name/password) credentials.
 
 Verify that you can successfully sign-in.
 
-![Jenkins Sidebar](https://user-images.githubusercontent.com/2159948/58137221-54fbe680-7be6-11e9-8f8d-8b92167c5a57.png)
+![Jenkins All](https://github.com/art-101/images/blob/master/JenkinsAll.png)
 
 LOOK AT ACTIVITY inside Jenkins-BlueOcean
 
