@@ -38,7 +38,10 @@ You may observe also the time of execution for every test.
 
 ![](https://github.com/art-101/images/blob/master/JenkinsBlueOceanTests-57.png)
 
-Verify that you can view the pipeline steps, executed for all jobs
+Verify that you can view performance of all jobs for different steps in the pipeline
+![Jenkins-BlueOcean Stage View](https://github.com/art-101/images/blob/master/JenkinsBlueOceanStageView.png)
+
+After clicking on specific job you will be able to see more details about every executed step in the pipeline
 
 ![Jenkins-BlueOcean Pipeline Steps](https://github.com/art-101/images/blob/master/JenkinsBlueOceanPipelineSteps.png)
 
