@@ -38,4 +38,8 @@ You may observe also the time of execution for every test.
 
 ![](https://github.com/art-101/images/blob/master/JenkinsBlueOceanTests-57.png)
 
+Verify that you can view the pipeline steps, executed for all jobs
+
+![Jenkins-BlueOcean Pipeline Steps](https://github.com/art-101/images/blob/master/JenkinsBlueOceanPipelineSteps.png)
+
 
