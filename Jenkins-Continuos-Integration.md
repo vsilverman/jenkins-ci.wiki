@@ -1,4 +1,4 @@
-Welcome to the jenkins-ci wiki!
+Welcome to the Jenkins Continuous Integration Overview!
 
 Purpose of this overview is to show how to automate the process of building, testing and deploying 
 your java and python apps using Jenkins Pipeline.
