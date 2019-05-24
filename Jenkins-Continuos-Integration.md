@@ -13,36 +13,36 @@ admin user with demo/demo (login_name/password) credentials.
 
 Verify that you can successfully sign-in.
 
-![Jenkins All](https://github.com/art-101/images/blob/master/JenkinsAll.png)
+![Jenkins All](https://raw.githubusercontent.com/art-101/images/master/JenkinsAll.png)
 
 LOOK AT ACTIVITY inside Jenkins-BlueOcean
 
 ![Jenkins-BlueOcean-activity](https://user-images.githubusercontent.com/2159948/58137919-0c91f800-7be9-11e9-861e-6f7683fa01c4.png)
 
-Now start run new builds and after that restart any previously executed job. 
+Now run new builds and after that restart any previously executed job. 
 
-![](https://github.com/art-101/images/blob/master/JenkinsBlueOceanBuildJavaApp.png)
+![Jenkins-BlueOcean-BuildJavaApp](https://raw.githubusercontent.com/art-101/images/master/JenkinsBlueOceanBuildJavaApp.png)
 
 Watch execution of your pipeline and observe how after build steps the test steps will follow
 
-![](https://github.com/art-101/images/blob/master/JenkinsBlueOceanPipeline-57.png)
+![](https://raw.githubusercontent.com/art-101/images/master/JenkinsBlueOceanPipeline-57.png)
 
 Wait until entire pipeline will be completed.  
 In case the color of the header will change to "green"  you will know that the pipeline
 completed successfully. You may also verify that your app is ready for demo or deployment.
 
-![](https://github.com/art-101/images/blob/master/JenkinsBlueOceanPipelineDemo-57.png)
+![](https://raw.githubusercontent.com/art-101/images/master/JenkinsBlueOceanPipelineDemo-57.png)
 
 Switch to the "Tests" tab and verify that all tests had passed.  
 You may observe also the time of execution for every test.
 
-![](https://github.com/art-101/images/blob/master/JenkinsBlueOceanTests-57.png)
+![](https://raw.githubusercontent.com/art-101/images/master/JenkinsBlueOceanTests-57.png)
 
 Verify that you can view performance of all jobs for different steps in the pipeline
-![Jenkins-BlueOcean Stage View](https://github.com/art-101/images/blob/master/JenkinsBlueOceanStageView.png)
+![Jenkins-BlueOcean Stage View](https://raw.githubusercontent.com/art-101/images/master/JenkinsBlueOceanStageView.png)
 
 After clicking on specific job you will be able to see more details about every executed step in the pipeline
 
-![Jenkins-BlueOcean Pipeline Steps](https://github.com/art-101/images/blob/master/JenkinsBlueOceanPipelineSteps.png)
+![Jenkins-BlueOcean Pipeline Steps](https://raw.githubusercontent.com/art-101/images/master/JenkinsBlueOceanPipelineSteps.png)
 
 
