@@ -1,0 +1,1 @@
+<a href="https://github.com/vsilverman/jenkins-ci">Jenkins Continuous Integration Project</a> is authored and maintained by <a href="https://github.com/vsilverman">Vlad Silverman</a>
